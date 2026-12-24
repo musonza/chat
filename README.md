@@ -4,6 +4,13 @@
 [![Downloads](https://poser.pugx.org/musonza/chat/d/total.svg)](https://packagist.org/packages/musonza/chat)
 [![Packagist](https://img.shields.io/packagist/v/musonza/chat.svg)](https://packagist.org/packages/musonza/chat)
 
+> [!IMPORTANT]
+> **New: Chat for Laravel for Rust 🦀**
+>
+> Building with Laravel for Rust? Try **[musonza-chat](https://github.com/musonza/chat-rust)**, the Rust version of this package, now in early access.
+>
+> It's a separate package, not a replacement. Nothing changes for this PHP package.
+
 ## Chat
 
 Create a Chat application for your multiple Models
